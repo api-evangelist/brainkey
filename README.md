@@ -66,7 +66,7 @@
 
 BrainKey provides a personal 3D brain dashboard powered by AI, enabling individuals and researchers to explore MRI scans, discover biomarkers, and gain actionable insights into brain health. Founded by neuroscientists, the platform aims to make complex neuroimaging data accessible and understandable for everyone, supporting both personal health monitoring and scientific research.
 
-**Areas:** Company
+**Areas:** Company · AI · Neuroimaging · Health · Research · Dashboard
 
 ## BrainKey on APIs.io
 
@@ -89,6 +89,9 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.brainkey.ai/)
+- [Documentation](https://dev.brainkey.ai/)
+- [Compliance](https://www.brainkey.ai/trust)
+- [GitHub](https://github.com/BrainKey)
 
 ## API Evangelist rating
 
